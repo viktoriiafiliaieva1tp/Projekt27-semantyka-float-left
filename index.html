@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Arkusz 08 lato 2025</title>
+    <style>
+
+        body {
+            font-family: Arial;
+            margin: 0;
+            padding: 0;
+        }
+        #kontener {
+            width: 850px; 
+            margin: 20px; 
+            border: 2px solid black;
+        }
+
+
+        header, nav, main, footer, .podblok, .sekcja {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        header {
+            background-color: pink; 
+            height: 50px;
+        }
+
+
+        nav {
+            width: 200px;
+            height: 300px; 
+            float: left; 
+            background-color: plum;
+            margin-right: 0; 
+        }
+
+        .podblok {
+            height: 50px;
+            margin-top: 5px;
+            background-color: white;
+        }
+
+        main {
+
+            width: 606px;
+            height: 300px;
+            float: left;
+            background-color: palevioletred;
+            margin-left: 0;
+            text-align: left;
+        }
+
+        .sekcja {
+            height: 70px; 
+            background-color: white;
+            text-align: center;
+        }
+        footer {
+            clear: both;
+            background-color: paleturquoise;
+            height: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div id="kontener">
+
+        <header>
+            Blok nagłówkowy
+        </header>
+
+        <nav>
+            Blok nawigacyjny
+            <div class="podblok">Blok 1</div>
+            <div class="podblok">Blok 2</div>
+            <div class="podblok">Blok 3</div>
+        </nav>
+
+        <main>
+            Blok główny
+            <section class="sekcja">Sekcja 1</section>
+            <section class="sekcja">Sekcja 2</section>
+            <section class="sekcja">Sekcja 3</section>
+        </main>
+
+        <footer>
+            Blok stopki
+        </footer>
+
+    </div>
+</body>
+</html>
